@@ -135,7 +135,6 @@
 .detail-box h3 {
     color: var(--primary-green);
     margin-bottom: 25px;
-    border-bottom: 2px solid var(--accent-gold);
     display: inline-block;
     padding-bottom: 5px;
 }
