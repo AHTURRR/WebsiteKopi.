@@ -240,55 +240,6 @@ button {
     min-height: 20px;
 }
 
-/* --- SECTION 3: WEBINAR --- */
-.webinar-section {
-    padding: 60px 5%;
-    max-width: 1000px;
-    margin: 40px auto;
-}
-
-.webinar-container {
-    background: linear-gradient(135deg, #3b2f2f 0%, #2c2222 100%);
-    color: white;
-    padding: 40px;
-    border-radius: 20px;
-}
-
-.webinar-header {
-    text-align: center;
-    margin-bottom: 30px;
-}
-
-.webinar-header h3 {
-    color: var(--accent-gold);
-    font-family: 'Lora', serif;
-    font-size: 1.8rem;
-}
-
-.form-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-}
-
-.webinar-container label {
-    color: #ddd;
-}
-
-.btn-webinar {
-    width: 100%;
-    background-color: var(--accent-gold);
-    color: var(--primary-green);
-    padding: 15px;
-    font-size: 1.1rem;
-    font-weight: bold;
-    border-radius: 10px;
-    margin-top: 20px;
-}
-
-.btn-webinar:hover {
-    background-color: #fff;
-}
 
 /* RESPONSIVE MOBILE */
 @media (max-width: 768px) {

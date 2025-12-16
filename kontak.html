@@ -23,11 +23,8 @@
             Kopi Linty
         </a>
         
-        <div class="menu-toggle" id="mobile-menu">
-           <span class="bar"></span>
-           <span class="bar"></span>
-           <span class="bar"></span>
-        </div>
+        <button class="menu-toggle" aria-label="Toggle navigation">
+        &#9776; </button> 
 
         <ul class="nav-menu">
           <button id="meu-close-button">&times;</button>
@@ -42,7 +39,7 @@
 
     <main>
       
-      <section class="page-title">
+      <section class="page-title mt-5 text-center">
         <h2>Hubungi Kami</h2>
         <p>Punya pertanyaan atau ingin bekerjasama? Kami siap mendengar.</p>
       </section>
@@ -123,15 +120,6 @@
             <h2 class="tools-title">Fitur Interaktif Pelanggan</h2>
             
             <div class="tools-grid">
-                <div class="tool-card">
-                    <h4>🔍 Cek Kategori Usia</h4>
-                    <p>Ketahui rekomendasi kopi berdasarkan usia Anda.</p>
-                    <div class="input-wrapper">
-                        <input type="number" id="usiaInput" placeholder="Umur (thn)" />
-                        <button type="button" onclick="cekKategori()" class="btn-tool">Cek</button>
-                    </div>
-                    <p id="hasilUsia" class="result-text"></p>
-                </div>
 
                 <div class="tool-card">
                     <h4>🧮 Estimasi Belanja</h4>
@@ -144,65 +132,11 @@
                     <p id="totalBelanja" class="result-text"></p>
                 </div>
 
-                <div class="tool-card testimoni-container">
-                    <h4>💬 Testimoni Live</h4>
-                    <div id="daftarTestimoni" class="testimoni-list">
-                        <p class="placeholder-text">Belum ada testimoni baru.</p>
-                    </div>
-                </div>
             </div>
         </div>
       </section>
 
-      <section class="webinar-section">
-        <div class="webinar-container">
-            <div class="webinar-header">
-                <h3>🎓 Daftar Webinar Kopi Linty</h3>
-                <p>Tingkatkan wawasan bisnis kopi Anda bersama para ahli.</p>
-            </div>
-
-            <form action="#" method="post" class="form-webinar" id="form-webinar">
-                <div class="form-grid">
-                    <div class="form-group">
-                        <label for="namaWebinar">Nama Peserta</label>
-                        <input type="text" id="namaWebinar" name="namaWebinar" placeholder="Nama Anda" />
-                        <span class="error-text" id="errorNamaWebinar"></span>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="emailWebinar">Email Aktif</label>
-                        <input type="text" id="emailWebinar" name="emailWebinar" placeholder="Email Anda" />
-                        <span class="error-text" id="errorEmailWebinar"></span>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="noHpWebinar">No. WhatsApp</label>
-                        <input type="text" id="noHpWebinar" name="noHpWebinar" placeholder="08..." />
-                        <span class="error-text" id="errorNoHpWebinar"></span>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="TopikWebinar">Pilih Topik</label>
-                        <select name="TopikWebinar" id="TopikWebinar">
-                            <option value="">-- Pilih Topik --</option>
-                            <option value="digital-marketing">Digital Marketing 101</option>
-                            <option value="product-knowledge">Deep Dive Product Knowledge</option>
-                            <option value="sales-strategy">Strategi Penjualan 2025</option>
-                        </select>
-                        <small class="error-message">Silakan pilih Topik</small>
-                    </div>
-                </div>
-
-                <div class="checkbox-group centered">
-                    <input type="checkbox" id="syarat" name="syaratWebinar" />
-                    <label for="syarat">Saya menyetujui syarat & ketentuan webinar.</label>
-                </div>
-                <small class="error-message" id="errorSyarat"></small>
-
-                <button type="submit" class="btn-webinar">Daftar Webinar Sekarang</button>
-            </form>
-        </div>
-      </section>
+      
 
     </main>
 
@@ -216,9 +150,9 @@
         <p>Dapatkan info promo dan menu terbaru di sosial media kami: </p>
         <a href="https://www.instagram.com/ahmdtrmdi?igsh=OGlweXVqcnlwZno3" class="btn-outline" target="_blank">
             <img src="img/da0be4b7e25b3b666983de0f8800a62d-removebg-preview.png" alt="logo ig" class="ig-logo">
-        <a href="https://www.instagram.com/ahmdtrmdi?igsh=OGlweXVqcnlwZno3" class="btn-outline" target="_blank">
+        <a href="https://www.youtube.com/@ahmadturmudi9028" class="btn-outline" target="_blank">
             <img src="img/9473477dfc8cb2859b32af6043236dca-removebg-preview.png" alt="logo ig" class="yt-logo">
-        <a href="https://www.instagram.com/ahmdtrmdi?igsh=OGlweXVqcnlwZno3" class="btn-outline" target="_blank">
+        <a href="https://www.tiktok.com/@ahmdtrmdi?is_from_webapp=1&sender_device=pc" class="btn-outline" target="_blank">
             <img src="img/257435115253d7c7fd42ac50af0a4ad7__1_-removebg-preview.png" alt="logo ig" class="tt-logo">
             
         </a>

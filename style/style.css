@@ -80,6 +80,7 @@ header {
   text-decoration: none;
   position: relative;
   transition: color 0.3s;
+  z-index: 10;
 }
 
 .nav-link:hover, .nav-link.active {
@@ -102,6 +103,16 @@ header {
 .nav-link:hover::after {
   width: 100%;
 }
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: rgb(0, 0, 0);
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
 
 /* Tombol close untuk mobile (default hidden) */
 #meu-close-button {
@@ -167,3 +178,36 @@ footer {
     transition: all 0.3s;
 }
 
+/* Media Query untuk Perangkat Mobile */
+@media screen and (max-width: 768px) {
+    
+    /* 1. Tampilkan Tombol Toggle dan Sembunyikan Link */
+    .menu-toggle {
+        display: block; /* Tampilkan ikon hamburger */
+    }
+    
+    .nav-menu {
+        /* Posisikan daftar link secara absolut atau buat menjadi kolom */
+        position: absolute;
+        top: 60px; /* Jarak dari header */
+        left: 0;
+        width: 100%;
+        background-color: #444; /* Warna latar belakang menu terbuka */
+        display: none; /* Kunci: Sembunyikan secara default di mobile */
+        flex-direction: column; /* Link menjadi vertikal */
+        z-index: 10; /* Pastikan menu di atas konten lain */
+    }
+
+    /* 2. Styling Tautan Vertikal */
+    .nav-menu a {
+        padding: 15px 20px;
+        border-bottom: 1px solid #555;
+        display: block; /* Agar link memenuhi lebar */
+    }
+
+    /* 3. Status Menu Terbuka */
+    /* Class ini akan ditambahkan oleh JavaScript */
+    .nav-menu.active {
+        display: flex; /* Tampilkan menu saat aktif */
+    }
+}
